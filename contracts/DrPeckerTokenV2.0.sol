@@ -1,3 +1,10 @@
+/*****************************************************
+**
+**    DR.PECKER INC. web extension app & service
+**    
+**    @copyright 2025 DR.PECKER INC.
+**
+*****************************************************/
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.30;
 
